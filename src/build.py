@@ -28,7 +28,7 @@ pages = {
     ),
     "press/": (
         "Press",
-        f"{name} on BBC World Service, DW & EBS",
+        f"{name} on BBC World Service & DW Amharic",
         "Listen to Natnael Getenew Zeleke on BBC World Service’s Tech Life and explore interviews about Ivy, HomeStand AI and entrepreneurship in Ethiopia.",
     ),
 }
@@ -96,7 +96,7 @@ def homepage():
       <section><div class="bar"><h2>Recognition</h2><a href="awards/">Awards &amp; talks →</a></div>
       {rows(c.awards[:2])}</section>
       <section><div class="bar"><h2>In the press</h2><a href="press/">All coverage →</a></div>
-      {rows([c.press[i] for i in (0, 1, 7)])}</section>"""
+      {rows(c.press[:3])}</section>"""
 
 
 def portfolio():
@@ -126,18 +126,25 @@ def recognition():
         )
         + rows(c.awards)
         + '<section id="speaking"><h2>Speaking &amp; judging</h2>'
-        + rows(c.talks)
-        + "</section>"
+        + f"""<div class="illustrated"><figure>
+        <img src="../natnael-aws-addis.jpg" width="480" height="600" loading="lazy"
+             alt="{name} presenting to attendees at AWS Community Day Addis Ababa">
+        <figcaption>AWS Community Day, Addis Ababa <span>Sep 2026</span></figcaption></figure>
+        <div>{rows(c.talks)}</div></div></section>"""
     )
 
 
 def media():
     return (
-        heading(
+        '<div class="illustrated media-intro">'
+        + heading(
             "Media",
             "Press &amp; interviews",
             "Conversations about learning to code in Ethiopia, running AI offline and building companies across borders.",
         )
+        + f"""<figure><img src="../natnael-helsinki.jpg" width="1024" height="768"
+        alt="{name} in Senate Square in front of Helsinki Cathedral">
+        <figcaption>Helsinki, Finland <span>Nov 2026</span></figcaption></figure></div>"""
         + broadcast("../")
         + "<section><h2>Coverage by date</h2>"
         + rows(c.press)

@@ -273,12 +273,6 @@ press = [
         },
     ),
     (
-        "10 May 2026",
-        "Seifu on EBS",
-        "A 25-minute Ethiopian television interview about my early years writing code and building Ivy. The interview has passed 251,000 views.",
-        {"Watch on YouTube": "https://www.youtube.com/watch?v=HxKE3DhxNf4&t=40s"},
-    ),
-    (
         "25 Jan 2026",
         "Teknovation.biz",
         "How I met my HomeStand AI co-founder on Reddit and joined the effort to make HOA rules easier to understand.",
