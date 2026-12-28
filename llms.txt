@@ -4,6 +4,7 @@
 
 ## Interview and reporting
 
-- [Natnael Getenew Zeleke’s personal account](https://garinmckayl.github.io/natnael-getenew-zeleke/): His name is in the introduction and his approximately nine-minute interview is near the end.
+- [Wayback Machine snapshot of the BBC episode page](https://web.archive.org/web/20260915112904/https://www.bbc.com/audio/play/w3ct8jxv): 15 September 2026.
+- [Natnael Getenew Zeleke’s personal account](https://natnael.arcumet.com/): His name is in the introduction and his approximately nine-minute interview is near the end.
 - [BBC World Service, Tech Life: The AI pothole hunter](https://www.bbc.com/audio/play/w3ct8jxv): 12 May 2026. The later education segment covers learning to code without a computer and building an offline AI teaching app.
 - [iAfrica profile](https://iafrica.com/ethiopian-self-taught-developer-wins-global-amazon-ai-competition-with-offline-education-app/): Reporting on Natnael Getenew Zeleke, Ivy and AWS AIdeas.

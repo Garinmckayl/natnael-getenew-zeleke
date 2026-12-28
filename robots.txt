@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://natnael.arcumet.com/sitemap.xml

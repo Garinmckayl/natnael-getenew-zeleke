@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Natnael Getenew Zeleke on BBC World Service | Ivy, an offline AI tutor</title>
   <meta name="description" content="Hear Ethiopian software developer Natnael Getenew Zeleke discuss learning to code without a computer and building Ivy on BBC World Service’s Tech Life, 12 May 2026.">
-  <link rel="canonical" href="https://garinmckayl.github.io/natnael-getenew-zeleke/">
+  <link rel="canonical" href="https://natnael.arcumet.com/">
   <meta name="robots" content="max-image-preview:large">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://garinmckayl.github.io/natnael-getenew-zeleke/">
+  <meta property="og:url" content="https://natnael.arcumet.com/">
   <meta property="og:title" content="Natnael Getenew Zeleke on BBC World Service">
   <meta property="og:description" content="From learning to code without a computer to building Ivy, an offline AI tutor. Listen to the Tech Life interview.">
-  <meta property="og:image" content="https://garinmckayl.github.io/natnael-getenew-zeleke/feature.jpg">
+  <meta property="og:image" content="https://natnael.arcumet.com/feature.jpg">
   <meta property="og:image:alt" content="Natnael Getenew Zeleke in Helsinki — Building Ivy, an offline AI tutor">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="style.css">
@@ -21,18 +21,18 @@
     "@graph": [
       {
         "@type": "ProfilePage",
-        "url": "https://garinmckayl.github.io/natnael-getenew-zeleke/",
+        "url": "https://natnael.arcumet.com/",
         "name": "Natnael Getenew Zeleke on BBC World Service",
-        "mainEntity": {"@id": "https://garinmckayl.github.io/natnael-getenew-zeleke/#person"},
+        "mainEntity": {"@id": "https://natnael.arcumet.com/#person"},
         "mentions": {"@id": "https://www.bbc.com/audio/play/w3ct8jxv"}
       },
       {
         "@type": "Person",
-        "@id": "https://garinmckayl.github.io/natnael-getenew-zeleke/#person",
+        "@id": "https://natnael.arcumet.com/#person",
         "name": "Natnael Getenew Zeleke",
         "jobTitle": "Software developer",
         "description": "Ethiopian software developer and creator of Ivy, an offline AI tutor for smartphones.",
-        "image": "https://garinmckayl.github.io/natnael-getenew-zeleke/natnael-getenew-zeleke.jpg",
+        "image": "https://natnael.arcumet.com/natnael-getenew-zeleke.jpg",
         "subjectOf": [
           {"@id": "https://www.bbc.com/audio/play/w3ct8jxv"},
           {"@type": "NewsArticle", "url": "https://iafrica.com/ethiopian-self-taught-developer-wins-global-amazon-ai-competition-with-offline-education-app/"}
@@ -46,7 +46,7 @@
         "datePublished": "2026-05-12",
         "partOfSeries": {"@type": "RadioSeries", "name": "Tech Life"},
         "publisher": {"@type": "Organization", "name": "BBC World Service"},
-        "contributor": {"@id": "https://garinmckayl.github.io/natnael-getenew-zeleke/#person"}
+        "contributor": {"@id": "https://natnael.arcumet.com/#person"}
       }
     ]
   }
@@ -60,8 +60,35 @@
         <p class="label"><i aria-hidden="true"></i> BBC World Service · Tech Life</p>
         <h1>Natnael<br>Getenew Zeleke</h1>
         <p class="intro">I’m a software developer from Ethiopia. On BBC World Service’s <em>Tech Life</em>, I shared how I learned to code without a computer and why I built Ivy, an AI tutor that works offline.</p>
-        <a class="listen" href="https://www.bbc.com/audio/play/w3ct8jxv"><span aria-hidden="true">▶</span> Listen on BBC Audio <span aria-hidden="true">↗</span></a>
-        <p class="cue">You’ll hear my name in the introduction. My interview runs for about nine minutes near the end of the episode.</p>
+        <button class="listen" hidden><span aria-hidden="true">▶</span> Play my interview</button>
+        <audio controls preload="none" aria-label="BBC World Service Tech Life, full episode" src="https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nkv8bh.mp3"></audio>
+        <p class="cue">The full BBC episode mentions me in the introduction. My interview starts about nine minutes from the end. Timing can vary with ads.</p>
+        <p class="cue" role="status"></p>
+        <p class="sources"><a href="https://www.bbc.com/audio/play/w3ct8jxv">BBC Audio ↗</a> · <a href="https://web.archive.org/web/20260915112904/https://www.bbc.com/audio/play/w3ct8jxv">Archived episode page ↗</a></p>
+        <script>
+          const player = document.querySelector('audio');
+          const jump = document.querySelector('.listen');
+          const notice = document.querySelector('[role="status"]');
+          function seekInterview() {
+            // Allow for varying pre-rolls and a short lead-in before the host speaks.
+            if (Number.isFinite(player.duration) && player.duration > 543) {
+              player.currentTime = player.duration - 543;
+            } else {
+              notice.textContent = 'Use the player to skip to the last nine minutes.';
+            }
+          }
+          function playbackError() {
+            notice.textContent = 'Playback unavailable here. Open BBC Audio below to listen.';
+          }
+          player.addEventListener('error', playbackError);
+          jump.hidden = false;
+          jump.addEventListener('click', () => {
+            notice.textContent = '';
+            if (player.readyState >= 1) seekInterview();
+            else player.addEventListener('loadedmetadata', seekInterview, {once: true});
+            player.play().catch(playbackError);
+          });
+        </script>
       </div>
       <figure>
         <img src="natnael-getenew-zeleke.jpg" width="766" height="1024" fetchpriority="high" alt="Natnael Getenew Zeleke standing beneath the Helsinki sign">

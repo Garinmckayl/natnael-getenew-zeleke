@@ -20,6 +20,11 @@ p { margin: 0 0 1em }
 .intro { max-width: 46ch; font-size: clamp(19px,1.65vw,23px) }
 .listen { display: inline-flex; gap: 16px; padding: 15px 24px; border-radius: 40px; background: #2346cf; color: white; text-decoration: none; font-size: 16px; font-weight: bold }
 .listen:hover { background: #142f9c }
+.listen { border: none; cursor: pointer }
+.listen[hidden], .cue:empty { display: none }
+audio { display: block; width: min(100%, 460px); margin-top: 14px }
+.sources { font-size: 15px; margin: 12px 0 0 }
+#interview > div { min-width: 0 }
 .cue { font-size: 15px; color: #52534d; margin: 16px 0 0; max-width: 50ch }
 figure { margin: 0 }
 img { display: block; width: 100%; height: auto }
