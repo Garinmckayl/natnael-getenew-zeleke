@@ -1,0 +1,29 @@
+<button class="listen" hidden><span aria-hidden="true">▶</span> Play my interview</button>
+<audio controls preload="none" aria-label="BBC World Service Tech Life, full episode" src="https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nkv8bh.mp3"></audio>
+<p class="cue">The full BBC episode mentions me in the introduction. My interview starts about nine minutes from the end. Timing can vary with ads.</p>
+<p class="cue" role="status"></p>
+<p class="sources"><a href="https://www.bbc.com/audio/play/w3ct8jxv">BBC Audio ↗</a> · <a href="https://web.archive.org/web/20260915112904/https://www.bbc.com/audio/play/w3ct8jxv">Archived episode page ↗</a></p>
+<script>
+  const player = document.querySelector('audio');
+  const jump = document.querySelector('.listen');
+  const notice = document.querySelector('[role="status"]');
+  function seekInterview() {
+    // Allow for varying pre-rolls and a short lead-in before the host speaks.
+    if (Number.isFinite(player.duration) && player.duration > 543) {
+      player.currentTime = player.duration - 543;
+    } else {
+      notice.textContent = 'Use the player to skip to the last nine minutes.';
+    }
+  }
+  function playbackError() {
+    notice.textContent = 'Playback unavailable here. Open BBC Audio below to listen.';
+  }
+  player.addEventListener('error', playbackError);
+  jump.hidden = false;
+  jump.addEventListener('click', () => {
+    notice.textContent = '';
+    if (player.readyState >= 1) seekInterview();
+    else player.addEventListener('loadedmetadata', seekInterview, {once: true});
+    player.play().catch(playbackError);
+  });
+</script>

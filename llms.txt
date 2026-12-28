@@ -1,10 +1,22 @@
 # Natnael Getenew Zeleke
 
-> Ethiopian software developer and creator of Ivy, an AI tutor designed to run offline on smartphones.
+> Natnael Getenew Zeleke is the Ethiopian co-founder and CEO of Ivy, founder of Arcumet, co-founder and CTO of HomeStand AI, and creator of Anima and Title AI.
 
-## Interview and reporting
+## Portfolio
+- [Home](https://natnael.arcumet.com/): Natnael Getenew Zeleke is the Ethiopian co-founder and CEO of Ivy, founder of Arcumet, co-founder and CTO of HomeStand AI, and creator of Anima and Title AI.
+- [Work](https://natnael.arcumet.com/work/): Explore Natnael Getenew Zeleke’s work on Ivy, Anima, Title AI, HomeStand AI and Arcumet, with engineering articles, live demos and open-source code.
+- [Awards](https://natnael.arcumet.com/awards/): Natnael Getenew Zeleke’s AWS 10,000 AIdeas Innovation Award, Amazon Nova UI Automation win, technical talks, grants and hackathon judging.
+- [Press](https://natnael.arcumet.com/press/): Listen to Natnael Getenew Zeleke on BBC World Service’s Tech Life and explore interviews about Ivy, HomeStand AI and entrepreneurship in Ethiopia.
 
-- [Wayback Machine snapshot of the BBC episode page](https://web.archive.org/web/20260915112904/https://www.bbc.com/audio/play/w3ct8jxv): 15 September 2026.
-- [Natnael Getenew Zeleke’s personal account](https://natnael.arcumet.com/): His name is in the introduction and his approximately nine-minute interview is near the end.
-- [BBC World Service, Tech Life: The AI pothole hunter](https://www.bbc.com/audio/play/w3ct8jxv): 12 May 2026. The later education segment covers learning to code without a computer and building an offline AI teaching app.
-- [iAfrica profile](https://iafrica.com/ethiopian-self-taught-developer-wins-global-amazon-ai-competition-with-offline-education-app/): Reporting on Natnael Getenew Zeleke, Ivy and AWS AIdeas.
+## Primary sources
+- [AWS Innovation Award winners](https://builder.aws.com/content/3D5gTWIjP2zvKncBZBCs849xRqn/aws-10000-aideas-competition-meet-the-winners)
+- [Ivy engineering article](https://builder.aws.com/content/3CQJ9SY2gNvSZKWd3tEq8ny7kSr/aideas-finalist-ivy-the-worlds-first-offline-capable-proactive-ai-tutoring-agent)
+- [Amazon Nova winners](https://amazon-nova.devpost.com/updates/41602-announcing-the-amazon-nova-hackathon-winners)
+- [Anima](https://github.com/Garinmckayl/anima)
+- [BBC Tech Life, 12 May 2026](https://www.bbc.com/audio/play/w3ct8jxv)
+- [Archived BBC episode page](https://web.archive.org/web/20260915112904/https://www.bbc.com/audio/play/w3ct8jxv)
+- [HomeStand AI profile](https://www.hypepotamus.com/homestand-ai-decodes-hoa-rules/)
+- [GitHub](https://github.com/Garinmckayl)
+- [LinkedIn](https://www.linkedin.com/in/natnael-getenew)
+- [Devpost](https://devpost.com/Garinmckayl)
+- [AWS Builder Center](https://builder.aws.com/community/@aiet)
